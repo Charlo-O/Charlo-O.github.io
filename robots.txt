@@ -1,11 +1,4 @@
 User-Agent: *
 Allow: /
-Disallow: /admin
-Disallow: /api/admin
-Disallow: /confirm/
-Disallow: /en/confirm/
-Disallow: /ama/manage/
-Disallow: /en/ama/manage/
-
-Host: https://charlo.cn
 Sitemap: https://charlo.cn/sitemap.xml
+Host: https://charlo.cn
